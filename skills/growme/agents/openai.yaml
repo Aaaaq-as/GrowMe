@@ -1,0 +1,4 @@
+interface:
+  display_name: "GrowMe"
+  short_description: "从一次退稿或一个学习目标出发，用新作品验证做法是否值得保留"
+  default_prompt: "用 $growme 分析这次退稿，试做改进，并告诉我哪些经验值得下次沿用。"
